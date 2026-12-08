@@ -1,7 +1,7 @@
 #include "Circle.h"
 #include <cmath>
 #include <stdexcept>
-
+пкпукпукпукп
 Circle::Circle(double r) : radius(r) {
     if (r <= 0) throw std::invalid_argument("Radius must be positive");
 }
